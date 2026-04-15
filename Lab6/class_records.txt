@@ -1,0 +1,18 @@
+Student 1
+Name: Alice
+Age: 20
+GPA: 3.5
+-----------
+
+Student 2
+Name: Bob
+Age: 21
+GPA: 4
+-----------
+
+Student 3
+Name: Steve
+Age: 19
+GPA: 3.2
+-----------
+
